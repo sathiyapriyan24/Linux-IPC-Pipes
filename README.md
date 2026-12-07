@@ -251,4 +251,4 @@ void client(void) {
 
 # RESULT:
 The program is executed successfully.
-](https://github.com/samjoel2307/Linux-IPC-Pipes)
+
